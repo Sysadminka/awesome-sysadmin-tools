@@ -45,6 +45,7 @@ A collection of awesome software and cool stuff for sysadmins.
 
 - [SmokePing](https://oss.oetiker.ch/smokeping/) - Graph latency to needed resources
 - [LibreSpeed](https://github.com/librespeed/speedtest) - selfhosted speedtest meter
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime, response-time history, TLS and domain expiry checks.
 
 ### Networking
 
